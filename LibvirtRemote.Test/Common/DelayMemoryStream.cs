@@ -1,6 +1,6 @@
 ﻿namespace LibvirtRemote.Test;
 
-public class DelayMemoryStream(int delayRead) : MemoryStream()
+internal class DelayMemoryStream(int delayRead) : MemoryStream()
 {
     private int delayRead = delayRead;
 

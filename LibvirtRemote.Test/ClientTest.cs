@@ -3,8 +3,9 @@
 using System.Net.Sockets;
 using Xdr;
 
-[TestClass]
 #pragma warning disable CA1001
+#pragma warning disable CA1515
+[TestClass]
 public class ClientTest
 {
     private VirtClient? client;
@@ -110,4 +111,5 @@ public class ClientTest
         virStream.WriteCompletedAsync(default).Wait();
     }
 }
+#pragma warning restore CA1515
 #pragma warning restore CA1001

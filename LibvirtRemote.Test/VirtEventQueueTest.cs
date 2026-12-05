@@ -1,5 +1,6 @@
 ﻿namespace LibvirtRemote.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class VirtEventQueueTest
 {
@@ -132,3 +133,4 @@ public class VirtEventQueueTest
         }
     }
 }
+#pragma warning restore CA1515

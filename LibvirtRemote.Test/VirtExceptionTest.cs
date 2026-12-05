@@ -2,6 +2,7 @@
 
 using System.Runtime.Serialization.Formatters.Binary;
 
+#pragma warning disable CA1515
 [TestClass]
 public class VirtExceptionTest
 {
@@ -38,3 +39,4 @@ public class VirtExceptionTest
     }
 #pragma warning restore SYSLIB0011
 }
+#pragma warning restore CA1515

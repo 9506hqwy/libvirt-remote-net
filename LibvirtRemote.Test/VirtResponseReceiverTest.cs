@@ -1,5 +1,6 @@
 ﻿namespace LibvirtRemote.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class VirtResponseReceiverTest
 {
@@ -226,3 +227,4 @@ public class VirtResponseReceiverTest
         return new VirtResponseReceiver(socket);
     }
 }
+#pragma warning restore CA1515
